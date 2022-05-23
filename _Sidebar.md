@@ -1,11 +1,11 @@
 1. [Start](Home)
 2. [Development with GitLab](Development-with-GitLab)
 3. [Local Development](Local-Development)
+4. Local development need to restart:
 *   [Application Server](Application-Server)
 *   [Config: Configuration](Config---Configuration)
 *   [Data: Application & Databases](Data---Application-&-Databases)
-
+5. Local development without restart:
 *   [Application Code](Application-Code)
 *   [Test](Test)
-
-*   [Publish Docker image](Publish-Docker-image)
+6. [Publish Docker image](Publish-Docker-image)
