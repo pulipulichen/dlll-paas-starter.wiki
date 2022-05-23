@@ -28,4 +28,20 @@ Please setup following environment:
 ![2022-05-23_22-30](https://user-images.githubusercontent.com/2345913/169842681-838792df-7434-4dea-9fbe-80c401b4bc22.png)
 ![2022-05-23_22-30_1](https://user-images.githubusercontent.com/2345913/169842691-9968792b-7858-4948-8f35-29fafbc81b12.png)
 
-Your initialization of project is completed when "FINISH" appear.
+7. Your initialization of project is completed when "FINISH" appear.
+8. You can check the application and administration page in following URL:
+  * APP: `http://localhost:8080/`
+  * ADMIN: `http://localhost:8000/`
+
+----
+
+# Next
+
+You should run `npm run init` after doing following setup:
+- Setup application server in Dockerfile: `/config/Dockerfile`: [Application Server](Application-Server)
+- Setup configuration files: `/config/project.yml`: [Config: Configuration](Config:-Configuration)
+- Setup application and database's initialized status with `/data/*.zip`: [Data](Data)
+
+The following changes will take effect immediately:
+- Modify the Application code: [Application Code](Application-Code)
+- Build test specs in `/test/cypress/integration/app/*.spec.js` and run `npm run test`: [Application Code](Application-Code)
