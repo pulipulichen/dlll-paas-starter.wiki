@@ -1,4 +1,3 @@
-# Location
 
 Configuration files are placed at `config` folder. The configuration files is written in YAML language.
 
