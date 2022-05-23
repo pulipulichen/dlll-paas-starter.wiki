@@ -36,7 +36,7 @@ Please setup following environment:
 
 ----
 
-# Next
+# Development start 
 
 You should run `npm run init` after doing following setup:
 - Setup application server in Dockerfile: `/config/Dockerfile`: [Application Server](Application-Server)
@@ -46,3 +46,18 @@ You should run `npm run init` after doing following setup:
 The following changes will take effect immediately:
 - Modify the Application code: [Application Code](Application-Code)
 - Build test specs in `/test/cypress/integration/app/*.spec.js` and run `npm run test`: [Test](Test)
+
+----
+
+# Publish application docker image
+
+1. Register an account on Docker Hub. https://hub.docker.com/signup 
+2. Login docker hub in console. `docker login` .
+3. Setup docker registry's repository and tag name in **deploy.publish_dockerhub** in `/config/project.yml` .
+
+````yaml
+deploy:  
+  publish_dockerhub: "username/repository-name:tag-name"
+````
+
+4. Execute the publish command: `npm run publish`
