@@ -8,4 +8,5 @@
 5. Local development without restart:
 *   [Application Code](Application-Code)
 *   [Test](Test)
+*   [Application administration](Application-administration)
 6. [Publish application package](Publish-application-package)
