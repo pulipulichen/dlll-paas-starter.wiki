@@ -45,3 +45,8 @@
 
 ![image](https://user-images.githubusercontent.com/2345913/169872326-990ab47d-c596-4b03-9c36-c450a9af15b1.png)
 
+6. The CI jobs are running. The time required for initialization is about 15 minutes.
+
+![image](https://user-images.githubusercontent.com/2345913/169872488-ff737852-4af4-441e-a264-84d652e84049.png)
+
+7. 
