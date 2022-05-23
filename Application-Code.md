@@ -44,28 +44,32 @@ database:
 
 The configuration of databases are set in environment variables. You can use the environment variables to connect the database after you enable the database in configuration.
 
-* For MySQL:
-  * DATABASE_MYSQL_HOST
-  * DATABASE_MYSQL_DATABASE
-  * DATABASE_MYSQL_USERNAME
-  * DATABASE_MYSQL_PASSWORD
-* For PostgreSQL:
-  * DATABASE_PGSQL_HOST
-  * DATABASE_PGSQL_DATABASE
-  * DATABASE_PGSQL_USERNAME
-  * DATABASE_PGSQL_PASSWORD
-* For SQLite:
-  * DATABASE_SQLITE_HOST: This is a path to **database.sqlite**
-* For MongoDB:
-  * DATABASE_MONGO_HOST
-  * DATABASE_MONGO_DATABASE
-  * DATABASE_MONGO_USERNAME
-  * DATABASE_MONGO_PASSWORD
-* For Neo4j:
-  * DATABASE_NEO4J_HOST: Please use "bolt" to connect Neo4j.
-  * DATABASE_NEO4J_DATABASE
-  * DATABASE_NEO4J_USERNAME
-  * DATABASE_NEO4J_PASSWORD
+### For MySQL:
+ * DATABASE_MYSQL_HOST
+ * DATABASE_MYSQL_DATABASE
+ * DATABASE_MYSQL_USERNAME
+ * DATABASE_MYSQL_PASSWORD
+
+### For PostgreSQL:
+ * DATABASE_PGSQL_HOST
+ * DATABASE_PGSQL_DATABASE
+ * DATABASE_PGSQL_USERNAME
+ * DATABASE_PGSQL_PASSWORD
+
+### For SQLite:
+ * DATABASE_SQLITE_HOST: This is a path to **database.sqlite**
+
+### For MongoDB:
+ * DATABASE_MONGO_HOST
+ * DATABASE_MONGO_DATABASE
+ * DATABASE_MONGO_USERNAME
+ * DATABASE_MONGO_PASSWORD
+
+### For Neo4j:
+ * DATABASE_NEO4J_HOST: Please use "bolt" to connect Neo4j.
+ * DATABASE_NEO4J_DATABASE
+ * DATABASE_NEO4J_USERNAME
+ * DATABASE_NEO4J_PASSWORD
 
 Example code to connect Neo4j in PHP:
 ````php
