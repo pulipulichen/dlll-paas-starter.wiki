@@ -39,7 +39,7 @@ Please setup following environment:
 
 You should run `npm run init` after doing following setup:
 - Setup application server in Dockerfile: `/config/Dockerfile`: [Application Server](Application-Server)
-- Setup configuration files: `/config/project.yml`: [Config: Configuration](Config:-Configuration)
+- Setup configuration files: `/config/project.yml`: [Config: Configuration](Config\:-Configuration)
 - Setup application and database's initialized status with `/data/*.zip`: [Data](Data)
 
 The following changes will take effect immediately:
