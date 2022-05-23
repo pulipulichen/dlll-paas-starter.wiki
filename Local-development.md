@@ -25,4 +25,7 @@ Please setup following environment:
 5. Install Node.js's package: `npm i`
 6. Test initialization by run command: `npm run init`
 
+![2022-05-23_22-30](https://user-images.githubusercontent.com/2345913/169842681-838792df-7434-4dea-9fbe-80c401b4bc22.png)
+![2022-05-23_22-30_1](https://user-images.githubusercontent.com/2345913/169842691-9968792b-7858-4948-8f35-29fafbc81b12.png)
 
+Your initialization of project is completed when "FINISH" appear.
