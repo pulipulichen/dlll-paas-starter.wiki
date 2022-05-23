@@ -82,11 +82,10 @@ $client = ClientBuilder::create()
             ->withDriver('bolt', 'bolt://' . $_ENV["DATABASE_NEO4J_USERNAME"] . ':' . $_ENV["DATABASE_NEO4J_PASSWORD"] .  '@' . $_ENV["DATABASE_NEO4J_HOST"])
             ->withDefaultDriver('bolt')
             ->build();
-?>php
-```
+?>
+````
 
 ## PHP's environment variable
-;
 
 If you want to use Neo4j and composer packages in PHP, you should do **require_once** in follow scipt:
 ````php
