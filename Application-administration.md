@@ -1,7 +1,7 @@
 In the administration page, you can do following actions:
 
 * Open console to application.
-* Backup data.
+* Backup data: [Data Application & Databases](Data---Application-&-Databases)
 * Manage databases.
 * Open GitLab repository page.
 * Open Quay repository page.
