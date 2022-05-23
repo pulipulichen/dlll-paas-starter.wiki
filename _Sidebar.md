@@ -8,4 +8,4 @@
 5. Local development without restart:
 *   [Application Code](Application-Code)
 *   [Test](Test)
-6. [Publish Docker image](Publish-Docker-image)
+6. [Publish application package](Publish-application-package)
