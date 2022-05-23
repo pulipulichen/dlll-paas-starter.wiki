@@ -1,7 +1,7 @@
-# 如何開始？
+# How to start
 
-- [本機開發](Local-development)
-- 雲端開發
+1. [Development with GitLab](Development-with-GitLab)
+2. [Local development](Local-Development)
 
 ----
 
