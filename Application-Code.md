@@ -18,7 +18,75 @@ Example usage in PHP:
 echo $_ENV["DATA_PATH"];
 ?>
 
-# PHP's environment variable
+# Database
+
+## Enable databases
+
+Following databases could be used in the application:
+- mysql: MySQL https://dev.mysql.com/doc/connectors/en/
+- pgsql: PostgreSQL https://www.postgresql.org/docs/
+- sqlite: SQLite https://www.sqlite.org/quickstart.html
+- mongo: MongoDB https://www.mongodb.com/docs/manual/
+- neo4j: Neo4j https://neo4j.com/product/cypher-graph-query-language/
+
+You can enable databases in **database.enabled_drivers** in `/config/project.yml`.
+
+````yaml
+database: 
+  enabled_drivers:
+  - mysql
+  - sqlite  
+  - pgsql 
+  - neo4j
+  - mongo
+````
+## Use database via environment variables
+
+The configuration of databases are set in environment variables. You can use the environment variables to connect the database after you enable the database in configuration.
+
+* For MySQL:
+  * DATABASE_MYSQL_HOST
+  * DATABASE_MYSQL_DATABASE
+  * DATABASE_MYSQL_USERNAME
+  * DATABASE_MYSQL_PASSWORD
+* For PostgreSQL:
+  * DATABASE_PGSQL_HOST
+  * DATABASE_PGSQL_DATABASE
+  * DATABASE_PGSQL_USERNAME
+  * DATABASE_PGSQL_PASSWORD
+* For SQLite:
+  * DATABASE_SQLITE_HOST: This is a path to **database.sqlite**
+* For MongoDB:
+  * DATABASE_MONGO_HOST
+  * DATABASE_MONGO_DATABASE
+  * DATABASE_MONGO_USERNAME
+  * DATABASE_MONGO_PASSWORD
+* For Neo4j:
+  * DATABASE_NEO4J_HOST: Please use "bolt" to connect Neo4j.
+  * DATABASE_NEO4J_DATABASE
+  * DATABASE_NEO4J_USERNAME
+  * DATABASE_NEO4J_PASSWORD
+
+Example code to connect Neo4j in PHP:
+````php
+<?php
+require_once $_ENV["PHP_VENDOR"].'/vendor/autoload.php';
+use \Laudis\Neo4j\DriverFactory;
+use \Laudis\Neo4j\ClientBuilder;
+use \Laudis\Neo4j\Types\Node;
+use \Laudis\Neo4j\Types\CypherList;
+use \Laudis\Neo4j\Types\CypherMap;
+use \Laudis\Neo4j\Authentication\Authenticate
+
+$client = ClientBuilder::create()
+            ->withDriver('bolt', 'bolt://' . $_ENV["DATABASE_NEO4J_USERNAME"] . ':' . $_ENV["DATABASE_NEO4J_PASSWORD"] .  '@' . $_ENV["DATABASE_NEO4J_HOST"])
+            ->withDefaultDriver('bolt')
+            ->build();
+?>php
+```
+
+## PHP's environment variable
+;
 
 If you want to use Neo4j and composer packages in PHP, you should do **require_once** in follow scipt:
 ````php
@@ -28,4 +96,3 @@ require_once $_ENV["PHP_VENDOR"].'/vendor/autoload.php';
 ````
 
 The environment variable **PHP_VENDOR** is the composer installation path.
-
