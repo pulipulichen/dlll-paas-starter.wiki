@@ -17,7 +17,7 @@ Example usage in PHP:
 <?php
 echo $_ENV["DATA_PATH"];
 ?>
-
+````
 # Database
 
 ## Enable databases
