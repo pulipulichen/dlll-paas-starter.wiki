@@ -49,4 +49,9 @@
 
 ![image](https://user-images.githubusercontent.com/2345913/169872488-ff737852-4af4-441e-a264-84d652e84049.png)
 
-7. 
+7. If the **test_cypress** is passed, The initialization is finish.
+
+![image](https://user-images.githubusercontent.com/2345913/169873112-ce674070-29c0-4db2-8b1a-a5fb68fb686f.png)
+
+8. 
+
