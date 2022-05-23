@@ -55,4 +55,5 @@
 
 8. Enter the **test_cypress** job, you can find out the application and administration pages' URL.
 
-![image](https://user-images.githubusercontent.com/2345913/169893855-d67791a9-1b90-4570-aec1-2a14bc1723f3.png)
+![image](https://user-images.githubusercontent.com/2345913/169894092-d82eefbe-0f61-4c72-972a-2f851e14ec66.png)
+
