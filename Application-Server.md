@@ -18,5 +18,12 @@ Read [Best practices for writing Dockerfiles](https://docs.docker.com/develop/de
 
 # FROM
 
-* You can search the suitable environment on dockerhub: https://hub.docker.com/search?q=
-* You also can use the private 
+* You can search the suitable environment in dockerhub: https://hub.docker.com/search?q=
+* You also can use the private docker image in GitLab.
+
+* Only debian and ubuntu releases are accepted.
+* Please don't use "alpine" release.
+
+# CMD
+
+* Please setup CMD in `/config/project.yml` .
