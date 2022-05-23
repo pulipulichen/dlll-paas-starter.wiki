@@ -26,6 +26,7 @@ Please setup following environment:
 6. Test initialization by run command: `npm run init`
 
 ![2022-05-23_22-30](https://user-images.githubusercontent.com/2345913/169842681-838792df-7434-4dea-9fbe-80c401b4bc22.png)
+
 ![2022-05-23_22-30_1](https://user-images.githubusercontent.com/2345913/169842691-9968792b-7858-4948-8f35-29fafbc81b12.png)
 
 7. Your initialization of project is completed when "FINISH" appear.
@@ -40,7 +41,7 @@ Please setup following environment:
 You should run `npm run init` after doing following setup:
 - Setup application server in Dockerfile: `/config/Dockerfile`: [Application Server](Application-Server)
 - Setup configuration files: `/config/project.yml`: [Config: Configuration](Config---Configuration)
-- Setup application and database's initialized status with `/data/*.zip`: [Data: Application & Databases](Data---Application-Databases)
+- Setup application and database's initialized status with `/data/*.zip`: [Data: Application & Databases](Data---Application-&-Databases)
 
 The following changes will take effect immediately:
 - Modify the Application code: [Application Code](Application-Code)
