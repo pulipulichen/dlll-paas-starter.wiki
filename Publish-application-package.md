@@ -16,3 +16,7 @@ deploy:
 
 # How to use publish application package
 
+1. Unzip the publish application package `app-publish-<tag>.zip` .
+2. Move to the folder.
+3. Execute the command: `docker-compose up`
+4. Open URL in browser: http://localhost:8080/
