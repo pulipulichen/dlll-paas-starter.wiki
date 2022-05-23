@@ -20,9 +20,20 @@
 1. When you initialize the project at first time. Application's data status is based on the `/data/*.zip`. After initialization, the files in application's data folder and database changes will not be reset.
 2. If you want to reset data status to `/data/*.zip`, please modify the data's persist_data to `false` in `/config/project.yml`:
 
-````
+````yaml
 data: 
   persist_data: false
 ````
 
 3. After you restart `npm run init` or run deploy in GitLab, the data status will be reset.
+
+----
+
+# Application's data_path
+
+* If you want to keep data in application without reset, please modify the app's data_path.
+
+````yaml
+app:
+  data_path: /var/www/html/data/
+````
