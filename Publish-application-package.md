@@ -1,3 +1,4 @@
+# Build publish application package
 
 1. Register an account on Docker Hub. https://hub.docker.com/signup 
 2. Login docker hub in console. `docker login` .
@@ -9,4 +10,9 @@ deploy:
 ````
 
 4. Execute the publish command: `npm run publish`
-5. You can use ...
+5. Get the publish result: `/tmp/publish/app-publish-<tag>.zip`
+
+----
+
+# How to use publish application package
+
