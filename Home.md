@@ -1,4 +1,9 @@
-Welcome to the dlll-paas-starter wiki!
+# 如何開始？
+
+- 本機開發
+- 雲端開發
+
+----
 
 
 1. `npm i`
