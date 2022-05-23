@@ -16,4 +16,6 @@ Please setup following environment:
 # Initialize
 
 1. Move to the place you want put the project.
-2. Get the 
+2. Get DLLL PAAS Starter's Git URL. For example: https://gitlab.nccu.syntixi.dev/pudding/dlll-paas-starter.git
+
+![image](https://user-images.githubusercontent.com/2345913/169841947-4cd8cc30-8d40-4c2b-b2e9-99cabddaa480.png)
