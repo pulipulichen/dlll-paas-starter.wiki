@@ -39,9 +39,9 @@ Please setup following environment:
 
 You should run `npm run init` after doing following setup:
 - Setup application server in Dockerfile: `/config/Dockerfile`: [Application Server](Application-Server)
-- Setup configuration files: `/config/project.yml`: [Config: Configuration](Config\:-Configuration)
-- Setup application and database's initialized status with `/data/*.zip`: [Data](Data)
+- Setup configuration files: `/config/project.yml`: [Config: Configuration](Config---Configuration)
+- Setup application and database's initialized status with `/data/*.zip`: [Data: Application & Databases](Data---Application-Databases)
 
 The following changes will take effect immediately:
 - Modify the Application code: [Application Code](Application-Code)
-- Build test specs in `/test/cypress/integration/app/*.spec.js` and run `npm run test`: [Application Code](Application-Code)
+- Build test specs in `/test/cypress/integration/app/*.spec.js` and run `npm run test`: [Test](Test)
