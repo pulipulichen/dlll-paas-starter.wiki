@@ -53,6 +53,18 @@ The following changes will take effect immediately:
 
 After you use `git push` to Gitlab, the CI runner will deploy your application to Kubernetes. 
 
+## Add comment to Docker image and Kubernetes
+
+You can set a word related your current work to Docker image's tag name and version name in Kubernetes.
+
+Please set the configuration **deploy.tag_prefix** in `/config/project.yml`:
+
+````yaml
+# /config/project.yml
+deploy:
+  tag_prefix: starter
+````
+
 ## Quick update
 
 If you only modify the files in `/app` and you want to update server quickly, change the configuration `deploy.only_update_app` to **true** in `/config/project.yml`.
