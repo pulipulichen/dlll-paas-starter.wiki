@@ -27,6 +27,17 @@ You can use `Cypress.env('values').auth.username` to get the variable:
 cy.log(Cypress.env('values').auth.username) 
 // user
 ````
+# Pressure testing
+
+* The tests in `/test/cypress/integration/app/` will be repeat 3 time in default. 
+* You can the repeat times in **app.test_repeats** in `/config/project.yaml` :
+
+For example, run 300 times for pressure testing:
+````yaml
+# /config/project.yaml
+app:
+  test_repeats: 300
+````
 
 ----
 
