@@ -61,4 +61,5 @@
 
 # Next
 
-Setup your local development environment: [Local Development](Local-Development)
+* Adjust public server performance: [Public server setup]（Public-server-setup）
+* Setup your local development environment: [Local Development](Local-Development)
