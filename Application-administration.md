@@ -18,8 +18,11 @@ In the administration page, you can do following actions:
 1. Change *deploy.admin_only_vpn* to true in `/config/project.yml`
 
 ````yaml
+# /config/project.yml
 deploy:
   admin_only_vpn: false
 ````
 
 2. Push to Gitlab.
+
+3. Connect PASS VPN to open the administration page.
