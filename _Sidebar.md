@@ -1,5 +1,6 @@
 1. [Start](Home)
 2. [Development with GitLab](Development-with-GitLab)
+* [Public server setup](Public-server-setup)
 3. [Local Development](Local-Development)
 4. Local development need to restart:
 *   [Application Server](Application-Server)
