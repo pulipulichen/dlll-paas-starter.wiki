@@ -1,6 +1,42 @@
-You can adjust the performance of public application server in `/config/project.yml` .
+You can adjust the performance of public application server in `/config/project.yaml` .
 
-* Custom domain name: **deploy.custom_domain** (default is disable by commented)
-* Resource limits: CPU, memory, storage
-* Application replicas: **app.max_replicas** (default: 3)
+* Custom domain name: **deploy.custom_domain** (default is disable by commented). CI runner will prevent different servers from setting the same custom domain name.
+
+````yaml
+# /config/project.yaml
+deploy:
+  custom_domain: your-speical-domain
+````
+
+* Resource requests and limits: CPU, memory, storage.
+
+The configuration of application is in `/config/project.yaml`.
+````yaml
+# /config/project.yaml
+app:
+  requests_cpu: 50m
+  requests_memory: 512Mi
+  limits_cpu: 500m
+  limits_memory: 2048Mi
+````
+Others are in `/config/environment.yaml`. Following is the configuration of MySQL:
+````yaml
+#/config/environment.yaml
+environment:
+  database:
+    mysql: 
+      limits_storage: 450Mi 
+      requests_cpu: 100m
+      requests_memory: 512Mi
+      limits_cpu: 500m
+      limits_memory: 2Gi
+````
+
+* Application replicas: **app.max_replicas** (default: 3) in `/config/project.yaml`.
+
+````yaml
+# /config/project.yaml
+app:
+  max_replicas: 3
+````
 
