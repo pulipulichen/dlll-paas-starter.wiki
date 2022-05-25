@@ -10,13 +10,15 @@ deploy:
 ````
 
 4. Execute the publish command: `npm run publish`
-5. Get the publish result: `/tmp/publish/app-publish-<tag>.zip`
+5. Get the publish result: `/publish/<tag>-<date>.zip`
 
 ----
 
-# How to use publish application package
+# How to use the publish application package
 
-1. Unzip the publish application package `app-publish-<tag>.zip` .
+1. Unzip the publish application package `<tag>-<date>.zip` .
 2. Move to the folder.
-3. Execute the command: `docker-compose up`
-4. Open URL in browser: http://localhost:8080/
+3. Execute the **start** script in your platform.
+4. Open URL in browser:
+> * APP: http://localhost:8080/
+> * ADMIN: http://localhost:8000/
