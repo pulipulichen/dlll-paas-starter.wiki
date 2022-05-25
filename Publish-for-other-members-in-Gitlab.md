@@ -8,8 +8,14 @@ deploy:
   only_update_app: false
 ````
 
-2. Ensure you backup application's data and databases' data in `/data/*.Zip. You can backup data in DATA gadget: [Data](link-to-data)
+2. Ensure you backup application's data and databases' data in `/data/*.Zip. You can backup data in DATA gadget: [Data Application & Databases](Data---Application-&-Databases)
 
-3. **deploy.tag_prefix**
+3. Set a name in **deploy.tag_prefix** in `/config/project.yaml`
 
-4. `/init-date.txt`
+````yaml
+# /config/project.yaml
+deploy:
+  tag_prefix: starter
+````
+
+4. Change `/init-date.txt` to build whole project.
