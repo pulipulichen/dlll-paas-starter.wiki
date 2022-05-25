@@ -15,6 +15,16 @@
 
 ----
 
+# Automatic backup
+
+* Data will be automatically backed up every week. 
+* Up to **4 weeks** of data will be saved. 
+* You can find out the backups in the **[archive** folder of DATA gadget.
+
+[[TODO Image
+
+----
+
 # Reset application's data status to `/data/*.zip`
 
 1. When you initialize the project at first time. Application's data status is based on the `/data/*.zip`. After initialization, the files in application's data folder and database changes will not be reset.
