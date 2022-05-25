@@ -17,7 +17,7 @@
 
 # Automatic backup
 
-* Data will be automatically backed up every week. 
+* For the server in Paas (not for local), data will be automatically backed up every week. 
 * Up to **4 weeks** of data will be saved. 
 * You can find out the backups in the **[archive** folder of DATA gadget.
 
@@ -34,6 +34,8 @@
 data: 
   persist_data: false
 ````
+
+Caution: **your data will be reset!!** Please save all your data before you do it.
 
 3. After you restart `npm run init` or run deploy in GitLab, the data status will be reset.
 
