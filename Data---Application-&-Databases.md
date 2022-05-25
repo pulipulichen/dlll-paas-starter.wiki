@@ -21,7 +21,7 @@
 * Up to **4 weeks** of data will be saved. 
 * You can find out the backups in the **[archive** folder of DATA gadget.
 
-[[TODO Image
+![image](https://user-images.githubusercontent.com/2345913/170202175-a6681863-b1e0-44ec-905d-06f3a3523d64.png)
 
 ----
 
