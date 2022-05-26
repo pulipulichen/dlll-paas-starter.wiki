@@ -12,3 +12,4 @@
 > *   [Test](Test)
 > *   [Application administration](Application-administration)
 5. [Publish application package](Publish-application-package)
+6. [Development architecture](Development-architecture)
