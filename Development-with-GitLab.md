@@ -36,32 +36,34 @@
 > 4. Disable email notifications **check**
 > 5. Save changes
 
-1. Enter the `/init-date.txt` in the root.
+![image](https://user-images.githubusercontent.com/2345913/170488164-767ffe29-da8f-4512-a16d-e115a1f41a08.png)
+
+2. Enter the `/init-date.txt` in the root.
 
 ![image](https://user-images.githubusercontent.com/2345913/169872009-e3b29c46-883d-4749-8cae-80bcf3974536.png)
 
-2. Click **Edit** button.
-3. Change the date to current time.
+3. Click **Edit** button.
+4. Change the date to current time.
 
 ![image](https://user-images.githubusercontent.com/2345913/169872131-71c04493-9b94-4d5f-84e3-a3f56a80b22c.png)
 
-4. Click **Commit changes** button.
+5. Click **Commit changes** button.
 
 ![image](https://user-images.githubusercontent.com/2345913/169872227-bf91e20f-0858-4702-85bc-f544ec785469.png)
 
-5. Left navigation sidebar > CI/CD > Jobs
+6. Left navigation sidebar > CI/CD > Jobs
 
 ![image](https://user-images.githubusercontent.com/2345913/169872326-990ab47d-c596-4b03-9c36-c450a9af15b1.png)
 
-6. The CI jobs are running. The time required for initialization is about 15 minutes.
+7. The CI jobs are running. The time required for initialization is about 15 minutes.
 
 ![image](https://user-images.githubusercontent.com/2345913/169872488-ff737852-4af4-441e-a264-84d652e84049.png)
 
-7. If the **test_cypress** is passed, The initialization is finish.
+8. If the **test_cypress** is passed, The initialization is finish.
 
 ![image](https://user-images.githubusercontent.com/2345913/169873112-ce674070-29c0-4db2-8b1a-a5fb68fb686f.png)
 
-8. Enter the **test_cypress** job, you can find out the application and administration pages' URL.
+9. Enter the **test_cypress** job, you can find out the application and administration pages' URL.
 
 ![image](https://user-images.githubusercontent.com/2345913/169894092-d82eefbe-0f61-4c72-972a-2f851e14ec66.png)
 
