@@ -20,6 +20,7 @@
  * **Username**: Your GitLab username.
  * **Password**: Your GitLab password.
  * **Project name**: Only accept English letter, number and hyper "-" .
+ * **Visibility Level**: Internal
  * Click **Create project**
 
 6. Wait for import progress and get the Git URL of the new project:
