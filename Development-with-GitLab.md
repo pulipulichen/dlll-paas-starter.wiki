@@ -29,6 +29,13 @@
 
 ## Initialization
 
+1. Disable Email Notification: 
+> 1. Settings 
+> 2. Visibility, project features, permissions
+> 3. Expand
+> 4. Disable email notifications **check**
+> 5. Save changes
+
 1. Enter the `/init-date.txt` in the root.
 
 ![image](https://user-images.githubusercontent.com/2345913/169872009-e3b29c46-883d-4749-8cae-80bcf3974536.png)
