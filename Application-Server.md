@@ -44,6 +44,6 @@ Gitlab CI will use the setting in `/config/Dockerfile` to build docker image and
 - **WORKDIR**: It should be the `/app/` codes in the application server. Default is `/app/`.
 - **COPY**: copy `/app/` codes to the application server.
 - **ENV**: Setup any environment variables for your docker image. (optional)
-- **EXPOSE**: The main port to connect application server. Default is *80*.
-- **USER**: The main user to run in the application server. Default is *root*.
+- **EXPOSE**: The main port to connect application server. Default is `80`.
+- **USER**: The main user to run in the application server. Default is `root`.
 - **CMD**: It should be the main command to execute.
