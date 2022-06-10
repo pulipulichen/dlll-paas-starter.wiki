@@ -47,3 +47,8 @@ Gitlab CI will use the setting in `/config/Dockerfile` to build docker image and
 - **EXPOSE**: The main port to connect application server. Default is `80`.
 - **USER**: The main user to run in the application server. Default is `root`.
 - **CMD**: It should be the main command to execute.
+
+# Session
+
+- Default session path is `/tmp/session`. You can change the configuration *app.share_data_path* in `/config/project.yaml`.
+- The data in session path is shared between the deployment replicas.
