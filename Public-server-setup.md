@@ -1,6 +1,8 @@
 You can adjust the performance of public application server in `/config/project.yaml` .
 
-* Custom domain name: **deploy.custom_domain** (default is disable by commented). CI runner will prevent different servers from setting the same custom domain name.
+## Custom domain name
+
+**deploy.custom_domain** (default is disable by commented). CI runner will prevent different servers from setting the same custom domain name.
 
 ````yaml
 # /config/project.yaml
@@ -8,7 +10,7 @@ deploy:
   custom_domain: your-speical-domain
 ````
 
-* Resource requests and limits: CPU, memory, storage.
+## Resource requests and limits: CPU, memory, storage.
 
 The configuration of application is in `/config/project.yaml`.
 ````yaml
@@ -32,11 +34,27 @@ environment:
       limits_memory: 2Gi
 ````
 
-* Application replicas: **app.max_replicas** (default: 3) in `/config/project.yaml`.
+## Application replicas
+
+**app.max_replicas** (default: 3) in `/config/project.yaml`.
 
 ````yaml
 # /config/project.yaml
 app:
   max_replicas: 3
+````
+
+## Hibernate
+
+- **app.hibernate** in `/config/project.yaml`. 
+- If hibernate feature is enabled, deployments will shutdown when no more Ingress connection after **app.hibernate.wait_for_minutes**. 
+- When any connection comes, the deployment will start from hibernation.
+- Deployment will stay awake while continuing to connect.
+
+````yaml
+app:
+  hibernate:
+    enable: true
+    wait_for_minutes: 180
 ````
 
