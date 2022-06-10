@@ -17,6 +17,7 @@ RUN npm install -g nodemon
 
 # ------------------
 # Following configuration will be used within CI/CD for Kubernetes. Please keep them at the bottom of file.
+# More information: https://github.com/pulipulichen/dlll-paas-starter/wiki/Application-Server
 
 COPY app/ /app/
 USER root
