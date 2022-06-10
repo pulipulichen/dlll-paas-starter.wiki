@@ -100,6 +100,13 @@ If you only want to push files to Gitlab without update the application server, 
 deploy:
   enable: false
 ````
+# Release disk space from docker
+
+For more information: https://stackoverflow.com/a/34616890/6645399
+
+````
+docker system prune -af
+````
 
 ----
 
