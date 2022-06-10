@@ -5,13 +5,26 @@ You can setup your application server via modifing the Dockerfile in `config/Doc
 There is the simplest template for Node.js.
 
 ````
-FROM node:18-alpine3.14
+FROM node:18.2.0-buster
+
+# ------------------
+# Install packages
+
+WORKDIR /app/
+COPY app/package.json /app/
+RUN npm i
+RUN npm install -g nodemon
+
+# ------------------
+# Following configuration will be used within CI/CD for Kubernetes. Please keep them at the bottom of file.
 
 COPY app/ /app/
+USER root
+EXPOSE 80
+ENV env1=a
+ENV env2=node
 WORKDIR /app/
-RUN npm i
-
-CMD ["node", "/app/index.js"]
+CMD ["nodemon", "/app/index.js"]
 ````
 
 Read [Best practices for writing Dockerfiles](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/) for more information.
@@ -24,6 +37,9 @@ Read [Best practices for writing Dockerfiles](https://docs.docker.com/develop/de
 * Only debian and ubuntu releases are accepted.
 * Please don't use "alpine" release.
 
-# CMD
+# Keywords in Docker file
 
-* Please setup CMD in `/config/project.yml` .
+Gitlab CI will use the setting in `/config/Dockerfile` to build docker image and deploy to Kubernetes.
+- WORKDIR: It should be the `/app/` codes in the application server.
+- ENV: Setup any environment variables for your 
+- CMD: It should be the main command to execute.
