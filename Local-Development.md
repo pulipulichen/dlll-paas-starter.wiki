@@ -6,10 +6,16 @@ Please setup following environment:
 * Docker compose: https://docs.docker.com/compose/install/
 * Node.js (recommend version: 16.15 LTS): https://nodejs.org/en/download/
 * Git: https://github.com/git-guides/install-git
-
-## Recommend IDE
-
 * Visual Studio Code: https://code.visualstudio.com/
+
+## For Windows user
+
+Please execute following command in your terminal (CMD命令提示字元 or Power Shell):
+````
+git config --global core.autocrlf input
+````
+
+Read this article for further information: https://blog.opasschang.com/confusing-git-autocrlf/
 
 ----
 
