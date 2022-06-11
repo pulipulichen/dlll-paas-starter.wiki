@@ -62,7 +62,7 @@ The following changes will take effect immediately:
 
 # Push to Gitlab
 
-1. Write message in `/config/commit_message.txt`. Message will be used in each **commit** and **docker image tag name**.
+1. Write message in `/config/git_commit_message.txt`. Message will be used in each **commit** and **docker image tag name**.
 2. Run `npm run git_push` to add, commit and push to Gitlab.
 3. After you push to Gitlab, the CI runner will deploy your application to Kubernetes. 
 
