@@ -22,7 +22,8 @@ Read this article for further information: https://blog.opasschang.com/confusing
 # Initialize
 
 1. Start Docker daemon.
-> * For Windows user: Start Docker Desktop
+> * For Windows and Mac OS user: Start Docker Desktop
+> * For Linux user: https://docs.docker.com/config/daemon/systemd/
 2. Move to the place you want put the project.
 3. Get the GIT URL of project which is based on DLLL PAAS Starter. For example: https://gitlab.nccu.syntixi.dev/pudding/dlll-paas-starter.git
 
