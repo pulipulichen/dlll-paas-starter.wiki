@@ -38,14 +38,17 @@
 
 ![image](https://user-images.githubusercontent.com/2345913/170488164-767ffe29-da8f-4512-a16d-e115a1f41a08.png)
 
-2. Enter the `/init-date.txt` in the root.
+2. Enter the `/config/status.yaml`.
 
-![image](https://user-images.githubusercontent.com/2345913/169872009-e3b29c46-883d-4749-8cae-80bcf3974536.png)
+![image](https://user-images.githubusercontent.com/2345913/173179913-2498a5a2-dc2f-41fa-af42-9dc561b2ca54.png)
 
 3. Click **Edit** button.
-4. Change the date to current time.
 
-![image](https://user-images.githubusercontent.com/2345913/169872131-71c04493-9b94-4d5f-84e3-a3f56a80b22c.png)
+![image](https://user-images.githubusercontent.com/2345913/173179924-4f3a9f3d-2e2f-4b9e-9019-44f414a77955.png)
+
+4. Change the **init_date** to current time.
+
+![image](https://user-images.githubusercontent.com/2345913/173180063-d98c3796-a7fc-4a0f-8acc-096ad53128f5.png)
 
 5. Click **Commit changes** button.
 
