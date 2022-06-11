@@ -2,6 +2,7 @@
 1. [Development with GitLab](Development-with-GitLab)
   > * [Public server setup](Public-server-setup)
   > * [Open container's console](Open-container's-console)
+  > * [Archive project](Archive-Project)
 2. [Local Development](Local-Development)
 3. Local development need to restart:
 > *   [Application Server](Application-Server)
