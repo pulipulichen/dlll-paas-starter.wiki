@@ -6,7 +6,10 @@ Please setup following environment:
 * Docker compose: https://docs.docker.com/compose/install/
 * Node.js (recommend version: 16.15 LTS): https://nodejs.org/en/download/
 * Git: https://github.com/git-guides/install-git
+
+IDE
 * Visual Studio Code: https://code.visualstudio.com/
+* Install **npm** extension: https://marketplace.visualstudio.com/items?itemName=eg2.vscode-npm-script
 
 ## For Windows user
 
@@ -59,19 +62,9 @@ The following changes will take effect immediately:
 
 # Push to Gitlab
 
-After you use `git push` to Gitlab, the CI runner will deploy your application to Kubernetes. 
-
-## Add comment to Docker image and Kubernetes
-
-You can set a word related your current work to Docker image's tag name and version name in Kubernetes.
-
-Please set the configuration **deploy.tag_prefix** in `/config/project.yml`:
-
-````yaml
-# /config/project.yml
-deploy:
-  tag_prefix: starter
-````
+1. Write message in `/config/commit_message.txt`. Message will be used in each **commit** and **docker image tag name**.
+2. Run `npm run git_push` to add, commit and push to Gitlab.
+3. After you push to Gitlab, the CI runner will deploy your application to Kubernetes. 
 
 ## Quick update
 
