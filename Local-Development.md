@@ -34,9 +34,11 @@ Read this article for further information: https://blog.opasschang.com/confusing
 
 4. Clone git: `git clone [GIT-URL]`
 5. Move in the project.
-6. Install Node.js's package: `npm i`
-7. Install Node.js's global package: `npm i -g cypress`
-8. Test initialization by run command: `npm run init`
+6. Install Node.js's package: `npm i` or run command `npm run init_install`
+
+![image](https://user-images.githubusercontent.com/2345913/173240051-39e5682b-af83-4bc6-b693-3b8938525779.png)
+
+7. Test initialization by run command: `npm run init`
 
 ![2022-05-23_22-30_1](https://user-images.githubusercontent.com/2345913/169842691-9968792b-7858-4948-8f35-29fafbc81b12.png)
 
