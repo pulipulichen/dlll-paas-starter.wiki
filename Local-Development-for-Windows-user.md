@@ -19,9 +19,9 @@ Read this article for more information:
 - https://blog.darkthread.net/blog/clear-reserved-tcp-port-ranges/
 - https://stackoverflow.com/a/66198584/6645399
 
-# Anti-Virus software white list
+# Error response from daemon: i/o timeout
 
-Please exclude Docker related software in your anti-virus software setting:
+Please exclude Docker related software in your anti-virus software exclusion setting:
 
 - C:\Program Files\Docker\Docker\resources
 > - com.docker.localhost-forwarder.exe
