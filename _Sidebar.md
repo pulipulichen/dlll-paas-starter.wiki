@@ -4,6 +4,7 @@
   > * [Open container's console](Open-container's-console)
   > * [Archive project](Archive-Project)
 2. [Local Development](Local-Development)
+> *   [For Windows User](Local-Development-for-Windows-user)
 3. Local development need to restart:
 > *   [Application Server](Application-Server)
 > *   [Config: Configuration](Config---Configuration)
