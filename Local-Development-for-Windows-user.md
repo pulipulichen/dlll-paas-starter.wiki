@@ -43,6 +43,6 @@ Or to exclude Docker in Windows Security by following instruction:
 8. Delete all files from C:\Users<name>\AppData\Roaming\Docker
 9. Start vmcompute from powershell "net start vmcompute"
 
-![image](https://user-images.githubusercontent.com/2345913/173301890-776e20e4-a4dd-49aa-852d-ee761dc46f89.png)
+![image](https://user-images.githubusercontent.com/2345913/173302946-88dc3843-9d25-4b31-aab2-34e2cfbeec91.png)
 
 Read the answer for more information: https://stackoverflow.com/a/68483748
