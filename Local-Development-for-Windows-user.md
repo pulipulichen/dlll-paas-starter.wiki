@@ -18,4 +18,13 @@ net start winnat
 Read this article for more information: 
 - https://blog.darkthread.net/blog/clear-reserved-tcp-port-ranges/
 - https://stackoverflow.com/a/66198584/6645399
- 
+
+# Anti-Virus software white list
+
+Please exclude Docker related software in your anti-virus software setting:
+
+- C:\Program Files\Docker\Docker\resources
+> - com.docker.localhost-forwarder.exe
+> - com.docker.wsl-distro-proxy.exe
+> - vpnkit.exe
+> - vpnkit-bridge.exe
