@@ -28,3 +28,17 @@ Please exclude Docker related software in your anti-virus software exclusion set
 > - com.docker.wsl-distro-proxy.exe
 > - vpnkit.exe
 > - vpnkit-bridge.exe
+
+Or to exclude Docker in Windows Security by following instruction:
+
+1. Open "Window Security"
+2. Open "App & Browser control"
+3. Click "Exploit protection settings" at the bottom
+4. Switch to "Program settings" tab
+5. Locate "C:\WINDOWS\System32\vmcompute.exe" in the list and expand it
+6. Click "Edit"
+7. Scroll down to "Code flow guard (CFG)" and uncheck "Override system settings"
+8. Delete all files from C:\Users<name>\AppData\Roaming\Docker
+9. Start vmcompute from powershell "net start vmcompute"
+
+Read the answer for more information: https://stackoverflow.com/a/68483748
