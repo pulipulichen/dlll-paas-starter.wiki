@@ -13,13 +13,8 @@ IDE
 
 ## For Windows user
 
-Please execute following command in your terminal (CMD命令提示字元 or Power Shell):
-````
-git config --global core.autocrlf input
-````
-
-Read this article for further information: https://blog.opasschang.com/confusing-git-autocrlf/
-
+Please following this instruction:
+https://github.com/pulipulichen/dlll-paas-starter/wiki/Local-Development-for-Windows-user
 ----
 
 # Initialize
