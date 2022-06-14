@@ -58,3 +58,33 @@ app:
     wait_for_minutes: 180
 ````
 
+## Cronjob
+
+You can set cronjob in **app.cronjob** in `/config/project.yaml`:
+
+````yaml
+app:
+  cronjob:
+  - url: /cronjob
+    schedule: "*/2 * * * *"
+  - url: https://blog.pulipuli.info
+    schedule: "*/5 * * * *"
+````
+
+* **url**: The URL you want to connect. Default host is the app.
+* **schedule**: 
+
+````
+# ┌───────────── minute (0 - 59)
+# │ ┌───────────── hour (0 - 23)
+# │ │ ┌───────────── day of the month (1 - 31)
+# │ │ │ ┌───────────── month (1 - 12)
+# │ │ │ │ ┌───────────── day of the week (0 - 6) (Sunday to Saturday;
+# │ │ │ │ │                                   7 is also Sunday on some systems)
+# │ │ │ │ │                                   OR sun, mon, tue, wed, thu, fri, sat
+# │ │ │ │ │
+# * * * * *
+````
+
+More information: https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/#cron-schedule-syntax
+
