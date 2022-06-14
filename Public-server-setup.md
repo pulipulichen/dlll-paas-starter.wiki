@@ -75,6 +75,7 @@ app:
 * **schedule**: 
 > * `* * * * *`: run every minutes.
 > * `*/5 * * * *`: run every 5 minutes.
+> * `0 2 * * *`: run everyday AM 2:00.
 > * `0 2 * * sun`: run every AM 2:00 on Sunday.
 
 ````
