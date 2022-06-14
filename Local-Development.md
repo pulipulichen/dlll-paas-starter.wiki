@@ -73,11 +73,19 @@ deploy:
 ````
 # Release disk space from docker
 
-For more information: https://stackoverflow.com/a/34616890/6645399
+Remove containers cache and volumes.
+
+````bash
+npm run pruge
+````
+
+Remove all data in Docker:
 
 ````
 docker system prune -af
 ````
+For more information: https://stackoverflow.com/a/34616890/6645399
+
 
 ----
 
