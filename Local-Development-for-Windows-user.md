@@ -1,3 +1,7 @@
+# Run project on the HDD or SSD disk
+
+Please clone the project to HDD or SSD disk. Don't put it on memory card, RAM disk, network directory.
+
 # autocrlf
 Please execute following command in your terminal (CMD命令提示字元 or Power Shell):
 ````
