@@ -73,6 +73,9 @@ app:
 
 * **url**: The URL you want to connect. Default host is the app.
 * **schedule**: 
+> * `* * * * *`: run every minutes.
+> * `*/5 * * * *`: run every 5 minutes.
+> * `0 2 * * sun`: run every AM 2:00 on Sunday.
 
 ````
 # ┌───────────── minute (0 - 59)
