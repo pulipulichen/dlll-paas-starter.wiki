@@ -62,29 +62,7 @@ The following changes will take effect immediately:
 2. Run `npm run git_push` to add, commit and push to Gitlab.
 3. After you push to Gitlab, the CI runner will deploy your application to Kubernetes. 
 
-## Quick update
-
-If you only modify the files in `/app` and you want to update server quickly, change the configuration `deploy.only_update_app` to **true** in `/config/project.yml`.
-
-````yaml
-# /config/project.yml
-deploy:
-  only_update_app: true
-````
-
-Quick update mode use `git pull` to update the files in app. Other changes include configuration will not take effect.
-
-## Build update
-
-If you update configuration in `/config/`, ZIP backups in `/data/`, YAML files in `/deploy/template/`, or tests in `/test/cypress/integration/app`, please change the configuration `deploy.only_update_app` to **false** in `/config/project.yml`.
-
-````yaml
-# /config/project.yml
-deploy:
-  only_update_app: false
-````
-
-## Prevent update
+## Prevent deploy
 
 If you only want to push files to Gitlab without update the application server, please change the configuration `deploy.enable` to **false** in `/config/project.yml`.
 
