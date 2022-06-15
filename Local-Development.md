@@ -19,13 +19,12 @@ https://github.com/pulipulichen/dlll-paas-starter/wiki/Requirement
 4. Clone git: `git clone [GIT-URL]`
 5. Move in the project.
 6. Install Node.js's package: `npm i`
-7. Install Node.js's global package: `npm i -g cypress`
-8. Test initialization by run command: `npm run init`
+7. Test initialization by run command: `npm run init`
 
 ![2022-05-23_22-30_1](https://user-images.githubusercontent.com/2345913/169842691-9968792b-7858-4948-8f35-29fafbc81b12.png)
 
-9. Your initialization of project is completed when "FINISH" appear.
-10. You can check the application and administration page in following URL:
+8. Your initialization of project is completed when "FINISH" appear.
+9. You can check the application and administration page in following URL:
   * APP: `http://localhost:8080/`
   * ADMIN: `http://localhost:8000/`
 
