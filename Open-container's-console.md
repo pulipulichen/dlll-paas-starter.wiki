@@ -14,6 +14,19 @@ Give dlll-paas-starter repository as an example:
 
 Your project's namespace in Kubernetes will be `<name>-<namespace>` (dlll-paas-starter-pudding).
 
+## Error
+
+![image](https://user-images.githubusercontent.com/2345913/173854710-aa5b2350-2c89-41d2-a548-4144a0786dda.png)
+
+If you got error message, like:
+* '_xsrf' argument missing from POST
+
+![image](https://user-images.githubusercontent.com/2345913/173855073-9db34576-1882-42ee-ac15-ac509464af84.png)
+
+Please disable the Acrobat chrome extension.
+
+----
+
 # 2. Search deployments in Rancher
 
 https://rancher.nccu.syntixi.dev/dashboard/c/local/explorer/apps.deployment
