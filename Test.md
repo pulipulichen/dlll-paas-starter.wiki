@@ -49,12 +49,12 @@ Tests will be run in local development and CI/CD in GitLab.
 
 ## Local development
 
-* The test will run after `npm run init` .
+* The test will run after `npm run start` .
 * Execute the command to run test only: `npm run app_test`
 
 ### Keep test opened 
 
-If you want to examine the test of application. Execute the command: `npm run test_noexit`. The test will keep opened when finishing.
+If you want to examine the test of application. Execute the command: `npm run app_text_preview`. The test will keep opened when finishing.
 
 ### Get the results in test
 
