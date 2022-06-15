@@ -27,7 +27,7 @@ Read this article for more information:
 
 # Disable Acrobat extension
 
-![image](https://user-images.githubusercontent.com/2345913/173851524-a31deefc-b451-400f-89e8-0a96a82a8eb7.png)
+![image](https://user-images.githubusercontent.com/2345913/173855073-9db34576-1882-42ee-ac15-ac509464af84.png)
 
 If you got problem when using console, please disable the Acrobat Chrome extension.
 
