@@ -37,7 +37,7 @@ data:
 
 Caution: **your data will be reset!!** Please save all your data before you do it.
 
-3. After you restart `npm run init` or push to GitLab, all the data will be reset.
+3. After you restart `npm run start` or push to GitLab, all the data will be reset.
 
 ----
 
