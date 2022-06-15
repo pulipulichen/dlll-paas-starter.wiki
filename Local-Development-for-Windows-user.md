@@ -25,6 +25,12 @@ Read this article for more information:
 - https://blog.darkthread.net/blog/clear-reserved-tcp-port-ranges/
 - https://stackoverflow.com/a/66198584/6645399
 
+# Disable Acrobat extension
+
+![image](https://user-images.githubusercontent.com/2345913/173851524-a31deefc-b451-400f-89e8-0a96a82a8eb7.png)
+
+If you got problem when using console, please disable the Acrobat Chrome extension.
+
 # Error response from daemon: i/o timeout
 
 Please exclude Docker related software in your anti-virus software exclusion setting:
