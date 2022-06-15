@@ -47,5 +47,5 @@ Caution: **your data will be reset!!** Please save all your data before you do i
 
 ````yaml
 app:
-  data_path: /var/www/html/data/
+  data_path: /data/
 ````
