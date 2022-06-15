@@ -1,6 +1,7 @@
 # Hardware
 
-* Hard disk size: 30GB remaining
+* System hard disk size: 30GB remaining
+  * If you don't have enough hard drive space, please refer to this article to move Docker to another hard drive.
 * RAM: 8GB
 * CPU: x86 architecture recommend
 
