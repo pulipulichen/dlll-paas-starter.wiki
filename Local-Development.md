@@ -19,7 +19,7 @@ https://github.com/pulipulichen/dlll-paas-starter/wiki/Requirement
 4. Clone git: `git clone [GIT-URL]`
 5. Move in the project.
 6. Install Node.js's package: `npm i`
-7. Test initialization by run command: `npm run init`
+7. Test initialization by run command: `npm run start`
 
 ![2022-05-23_22-30_1](https://user-images.githubusercontent.com/2345913/169842691-9968792b-7858-4948-8f35-29fafbc81b12.png)
 
@@ -32,7 +32,7 @@ https://github.com/pulipulichen/dlll-paas-starter/wiki/Requirement
 
 # Start development 
 
-You should run `npm run init` after doing following setup:
+You should run `npm run start` after doing following setup:
 - Setup application server in Dockerfile: `/config/Dockerfile`: [Application Server](Application-Server)
 - Setup configuration files: `/config/project.yml`: [Config: Configuration](Config---Configuration)
 - Setup application and database's initialized status with `/data/*.zip`: [Data: Application & Databases](Data---Application-&-Databases)
