@@ -55,7 +55,7 @@ Tests will be run in local development and CI/CD in GitLab.
 
 ### Keep test opened 
 
-If you want to examine the test of application. Execute the command: `npm run app_text_preview`. The test will keep opened when finishing.
+If you want to examine the test of application. Execute the command: `npm run app_test_preview`. The test will keep opened when finishing.
 
 ### Get the results in test
 
