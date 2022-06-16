@@ -11,7 +11,7 @@ You can get configuration and the URL of application and administration page wit
 
 * **Cypress.env('APP_URL')**: The URL to application page.
 * **Cypress.env('ADMIN_URL')**: The URL to administration page.
-* **Cypress.env('DEV_LOCAL')**: true if you run application in localhost.
+* **Cypress.env('DEV_LOCAL')**: return **true** if you run application in localhost.
 
 * **Cypress.env('values')**: The configuration files will be merged and converted to JSON format.
 
