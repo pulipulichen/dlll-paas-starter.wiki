@@ -50,7 +50,8 @@ Tests will be run in local development and CI/CD in GitLab.
 ## Local development
 
 * The test will run after `npm run start` .
-* Execute the command to run test only: `npm run app_test`
+* Run test only: `npm run app_test`
+* Run test and display window: `npm run app_test_preview`
 
 ### Keep test opened 
 
