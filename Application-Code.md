@@ -99,3 +99,23 @@ require_once $_ENV["PHP_VENDOR"].'/vendor/autoload.php';
 ````
 
 The environment variable **PHP_VENDOR** is the composer installation path.
+
+----
+
+# Get environment variables in different languages
+
+PHP example: (Note the **; (semicolon)**)
+````php
+echo $_ENV["DATA_PATH"]; // /data
+````
+
+Node.js example:
+````js
+console.log(process.env["DATA_PATH"]) // /data
+````
+
+Python example:
+````python
+import os
+print(os.environ("DATA_PATH")) // /data
+````
