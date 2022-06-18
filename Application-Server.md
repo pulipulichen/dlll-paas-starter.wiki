@@ -64,9 +64,9 @@ https://hub.docker.com/layers/php/library/php/7.4.30-apache-buster/images/sha256
 
 You can find out key parameters in the Dockerfile:
 
-* IMAGE LAYER 28: WORKDIR /var/www/html
-* IMAGE LAYER 29: EXPOSE 80
-* IMAGE LAYER 30: CMD ["apache2-foreground"] (only the latest CMD can work)
+* IMAGE LAYER 28: **WORKDIR** /var/www/html (only the **latest** WORKDIR will take effect)
+* IMAGE LAYER 29: **EXPOSE** 80
+* IMAGE LAYER 30: **CMD** ["apache2-foreground"] (only the **latest** CMD will take effect)
 
 If the **USER** does not set it, **root** is used by default.
 If the **WORKDIR** does not set it, **/** is used by default.
