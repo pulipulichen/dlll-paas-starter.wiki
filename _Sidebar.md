@@ -7,6 +7,7 @@
 > *   [Requirement](Requirement)
 > *   [For Windows User](Local-Development-for-Windows-user)
 3. Local development need to restart:
+> *   [How to develop a project from existing code](How-to-develop-a-project-from-existing-code)
 > *   [Application Server](Application-Server)
 > *   [Config: Configuration](Config---Configuration)
 > *   [Data: Application & Databases](Data---Application-&-Databases)
