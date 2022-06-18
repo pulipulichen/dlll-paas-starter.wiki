@@ -46,6 +46,7 @@ define( 'DB_HOST', $_ENV["DATABASE_MYSQL_HOST"] );
 ## Configurable data path 
 
 We recommend you put the data directory out of `/app/`.
+
 For example, we can set the Moodle's data path in `/app/config.php`:
 
 ````php
@@ -70,6 +71,32 @@ If the project need data path in `/app`, please modify the `/config/project.yaml
 // /config/project.yaml
 app:
   data_path: /app/wp-content/
+````
+
+----
+
+# Website root URL
+
+You can use following environment variables to setup the website root URL:
+
+* **WWW_ROOT**: for example `//dlll-paas-starter.pudding.paas.dlll.pulipuli.info`
+* **WWW_ROOT_HTTP**: for example `http://dlll-paas-starter.pudding.paas.dlll.pulipuli.info`
+* **WWW_ROOT_HTTPS**: for example `https://dlll-paas-starter.pudding.paas.dlll.pulipuli.info`
+
+For example, we can set the Moodle's data path in `/app/config.php`:
+
+````php
+// original /app/config.php
+
+$CFG->wwwroot   = 'http://example.com/moodle';
+````
+
+Please modify the configuration with environment variables:
+
+````php
+// /app/config.php in DLLL PAAS starter
+
+$CFG->wwwroot   = $_ENV["WWW_ROOT_HTTPS"];
 ````
 
 ----
