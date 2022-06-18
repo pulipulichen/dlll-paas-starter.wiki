@@ -130,3 +130,11 @@ Python example:
 import os
 print(os.environ("DATA_PATH")) // /data
 ````
+
+ini example:
+````ini
+user     = ${DATABASE_MYSQL_USERNAME}
+password = ${DATABASE_MYSQL_PASSWORD}
+dbname   = ${DATABASE_MYSQL_DATABASE}
+host     = ${DATABASE_MYSQL_HOST}
+````
