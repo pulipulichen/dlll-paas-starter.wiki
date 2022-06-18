@@ -2,10 +2,10 @@
 
 Modify the database connection with environment variables.
 
-For example, WordPress's database connection configuration is written in `wp-config.php`
+For example, WordPress's database connection configuration is written in `/app/wp-config.php`
 
 ````php
-// wp-config.php
+// original /app/wp-config.php
 
 // ** Database settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
@@ -23,7 +23,7 @@ define( 'DB_HOST', 'localhost' );
 
 Please modify the configuration with environment variables:
 ````php
-// wp-config.php
+// /app/wp-config.php in DLLL PAAS starter
 
 // ** Database settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
@@ -37,6 +37,39 @@ define( 'DB_PASSWORD', $_ENV["DATABASE_MYSQL_PASSWORD"] );
 
 /** Database hostname */
 define( 'DB_HOST', $_ENV["DATABASE_MYSQL_HOST"] );
+````
+
+----
+
+# Data path
+
+## Configurable data path 
+
+We recommend you put the data directory out of `/app/`.
+For example, we can set the Moodle's data path in `/app/config.php`:
+
+````php
+// original /app/config.php
+
+$CFG->dataroot  = '/home/example/moodledata';
+````
+
+Please modify the configuration with environment variables:
+
+````php
+// /app/config.php in DLLL PAAS starter
+
+$CFG->dataroot  = $_ENV["DATA_PATH"];
+````
+
+## Fixed data path 
+
+If the project need data path in `/app`, please modify the `/config/project.yaml`
+
+````yaml
+// /config/project.yaml
+app:
+  data_path: /app/wp-content/
 ````
 
 ----
