@@ -89,7 +89,18 @@ $client = ClientBuilder::create()
 ?>
 ````
 
-## PHP's environment variable
+# Website root URL
+
+You can use following environment variables to setup the website root URL:
+
+* **WWW_ROOT**: for example `//dlll-paas-starter.pudding.paas.dlll.pulipuli.info`
+* **WWW_ROOT_HTTP**: for example `http://dlll-paas-starter.pudding.paas.dlll.pulipuli.info`
+* **WWW_ROOT_HTTPS**: for example `https://dlll-paas-starter.pudding.paas.dlll.pulipuli.info`
+
+
+----
+
+# PHP's environment variable
 
 If you want to use Neo4j and composer packages in PHP, you should do **require_once** in follow scipt:
 ````php
