@@ -3,6 +3,11 @@
 
 # argocd_auth_token
 
+Connect Gitlab repo
+![image](https://user-images.githubusercontent.com/2345913/176717136-ce6d038a-5a88-45c4-b952-0705cda2617b.png)
+
+----
+
 Settings / Accounts / admin
 Tokens
 
