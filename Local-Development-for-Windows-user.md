@@ -10,6 +10,12 @@ git config --global core.autocrlf input
 
 Read this article for further information: https://blog.opasschang.com/confusing-git-autocrlf/
 
+# Skip SSL cert
+
+````
+git config --global http.sslverify false
+````
+
 # Port blocked
 
 ``ERROR: for data  Cannot start service data: Ports are not available: listen tcp 0.0.0.0:8002: bind: An attempt was made to access a socket in a way forbidden by its access permissions.``
